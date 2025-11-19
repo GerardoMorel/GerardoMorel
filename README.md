@@ -46,6 +46,17 @@ Estoy en búsqueda activa de oportunidades para seguir creciendo como **Frontend
 - VSCode  
 - Diseño visual básico (miniaturas, layouts, UI simple)
 
+### 📚 Actualmente aprendiendo
+- React (componentes, hooks, routing)
+- Electron (estructura base y empaquetado de apps)
+- Mejores prácticas de frontend y accesibilidad
+
+### 🗺️ Mi roadmap de aprendizaje
+- Dominar React y su ecosistema
+- Completar mi primer app de escritorio con Electron
+- Aprender TypeScript
+- Comenzar proyectos fullstack (Node.js)
+
 ---
 
 ## 💼 Proyectos destacados
